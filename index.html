@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1f6f54">
+<meta name="description" content="AMC 策略大师：题库原文、答案与解析、单题策略、策略卡与决策网。">
+<title>AMC 策略大师</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/" aria-label="首页">
+    <span class="logo">A</span>
+    <div><b>AMC 策略大师</b><small>题库 × 答案 × 单题分析 × 策略卡</small></div>
+  </a>
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="打开菜单" aria-expanded="false">☰</button>
+  <nav class="nav" id="nav" aria-label="主导航">
+    <a href="#/" data-nav="home">首页</a>
+    <a href="#/bank" data-nav="bank">题库</a>
+    <a href="#/topics" data-nav="topics">策略中心</a>
+    <a href="#/errors" data-nav="errors">错题本</a>
+    <a href="#/practice" data-nav="practice">刷题</a>
+    <a href="#/about" data-nav="about">关于</a>
+  </nav>
+  <form class="gsearch" id="gsearch" role="search">
+    <input id="gq" type="search" placeholder="搜题干关键词…" aria-label="搜题干关键词" autocomplete="off">
+    <button type="submit">搜</button>
+  </form>
+</header>
+<main class="wrap" id="app" aria-live="polite">
+  <p class="loading">正在加载…</p>
+</main>
+<footer class="foot" id="foot">
+  <p>AMC 策略大师 · 数据由本地题库与策略库现算生成 · 仅供个人研究学习，题库与教材版权归原出版方。</p>
+</footer>
+<script src="js/app.js"></script>
+</body>
+</html>
